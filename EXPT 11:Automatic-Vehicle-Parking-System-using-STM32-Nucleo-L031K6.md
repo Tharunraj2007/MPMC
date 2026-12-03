@@ -175,7 +175,8 @@ while (1)
 ```
 
 ## Circuit Connections
-![Uploading image.png…]()
+<img width="1192" height="570" alt="exp 11" src="https://github.com/user-attachments/assets/e870eb38-d5aa-4498-b575-61a3f1198241" />
+
 
 
 ### Slot 1 Pushbutton
