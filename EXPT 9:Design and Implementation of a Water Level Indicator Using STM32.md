@@ -161,6 +161,7 @@ while (1)
 ```
 
 ## Circuit Connections
+<img width="720" height="1600" alt="exp 9" src="https://github.com/user-attachments/assets/ff4661a9-9b79-43d8-9ea1-3634cc3e15f1" />
 
 ### Potentiometer
 
