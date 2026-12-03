@@ -116,6 +116,7 @@ The water-level information is displayed on the **Wokwi Serial Monitor** using U
 
 
 ## Circuit Connections
+<img width="960" height="1280" alt="exp 10" src="https://github.com/user-attachments/assets/30ac39f0-62e7-44ba-bcc8-5f6da70ca354" />
 
 ### Potentiometer
 
